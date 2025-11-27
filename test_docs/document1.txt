@@ -1,0 +1,1 @@
+This is a sample document for testing the document similarity detector. It contains some text that will be compared with other documents to find similarities.

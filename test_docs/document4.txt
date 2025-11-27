@@ -1,0 +1,2 @@
+This is a sample document for testing the document similarity detector. It contains some text that will be compared with other documents to find similarities. This is duplicated content to ensure high similarity scores.
+This is a sample document for testing the document similarity detector. It contains some text that will be compared with other documents to find similarities. This is duplicated content to ensure high similarity scores.

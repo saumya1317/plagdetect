@@ -1,0 +1,1 @@
+Completely different content here. This document should have low similarity with the others. It discusses topics unrelated to document similarity detection systems.
